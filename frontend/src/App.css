@@ -1,0 +1,45 @@
+#root {
+  height: 100vh;
+  padding: 0;
+}
+
+/* WhatsApp-like green color */
+.bg-green-100 {
+  background-color: #dcf8c6;
+}
+
+.bg-green-600 {
+  background-color: #25D366;
+}
+
+.bg-green-700 {
+  background-color: #128C7E;
+}
+
+/* Message bubble styling */
+.rounded-tr-none {
+  border-top-right-radius: 0;
+}
+
+.rounded-tl-none {
+  border-top-left-radius: 0;
+}
+
+/* Scrollbar styling */
+.scroll-hidden { 
+  scrollbar-width: thin;
+  scrollbar-color: #cccccc #f0f0f0;
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll-hidden::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+.scroll-hidden::-webkit-scrollbar-thumb {
+  background-color: #cccccc;
+  border-radius: 3px;
+}
